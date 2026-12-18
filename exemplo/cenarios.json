@@ -1,0 +1,44 @@
+{
+  "scenarios": [
+    {
+      "name": "Coastal City 2040",
+      "demand_mld": 420,
+      "surface_mld": 150,
+      "groundwater_mld": 60,
+      "reuse_mld": 120,
+      "desal_mld": 90,
+      "rain_mld": 35,
+      "leakage_pct": 12
+    },
+    {
+      "name": "Arid Inland 2040",
+      "demand_mld": 260,
+      "surface_mld": 40,
+      "groundwater_mld": 70,
+      "reuse_mld": 80,
+      "desal_mld": 0,
+      "rain_mld": 15,
+      "leakage_pct": 18
+    },
+    {
+      "name": "Rainy Metropolis 2035",
+      "demand_mld": 680,
+      "surface_mld": 420,
+      "groundwater_mld": 90,
+      "reuse_mld": 90,
+      "desal_mld": 0,
+      "rain_mld": 110,
+      "leakage_pct": 15
+    },
+    {
+      "name": "Legacy Network 2026",
+      "demand_mld": 500,
+      "surface_mld": 330,
+      "groundwater_mld": 120,
+      "reuse_mld": 10,
+      "desal_mld": 0,
+      "rain_mld": 5,
+      "leakage_pct": 32
+    }
+  ]
+}
